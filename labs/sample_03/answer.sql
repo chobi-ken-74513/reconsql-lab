@@ -1,0 +1,1 @@
+-- Read README.md in this lab, then write one SQLite query below.
