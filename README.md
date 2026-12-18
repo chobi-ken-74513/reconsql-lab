@@ -7,9 +7,10 @@
 
 Work through three linked incidents at a fictional online retailer. Write SQLite queries, check your answers locally with a mutation-proof auto-grader, and trace charges from Shopify orders to Stripe payouts and bank postings. Built for **data analysts, analytics engineers, and fintech/e-commerce SQL interview candidates** who already know `SELECT`, `JOIN`, and `GROUP BY`.
 
+- **Try Lab 01 Live in Your Browser (Zero install)**: [Launch the interactive SQLite playground](https://reconsql-lab.pages.dev/#lab)
 - **Direct Free Download (Zero setup)**: [Download `reconsql-free-3labs-v1.zip` (v1.0.0)](https://github.com/chobi-ken-74513/reconsql-lab/releases/latest/download/reconsql-free-3labs-v1.zip)
 - **Illustrated Guide**: [Open `ReconSQL-Workbook.pdf` (7 pages)](ReconSQL-Workbook.pdf) · [Data Dictionary](DATA_DICTIONARY.md)
-- **Full Curriculum**: [See the 24-Lab Syllabus](SYLLABUS_24_LABS.md) *(Core Edition 12-Lab Pack launching at $29 — instant ZIP delivery)*
+- **Core Edition (12 Labs — $29 Individual / $99 Team)**: [Get Core Edition with instant ZIP delivery](https://reconsql-lab.pages.dev/#pricing) · [See the 24-Lab Syllabus](SYLLABUS_24_LABS.md)
 
 ---
 
